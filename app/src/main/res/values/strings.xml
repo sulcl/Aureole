@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">Aureole</string>
+    <string name="nav_sanctuary">Sanctuary</string>
+    <string name="nav_science">Science</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="safety_title">Before You Enter the Light</string>
+    <string name="safety_subtitle">Aureole uses rhythmic flashlight pulses behind closed eyelids to encourage deep relaxation. Please review these safety requirements.</string>
+    <string name="safety_check_epilepsy">I have no personal or family history of epilepsy, seizures, or photosensitive reactions.</string>
+    <string name="safety_check_medical">I do not experience severe light-triggered migraines, unexplained fainting, or acute eye conditions.</string>
+    <string name="safety_check_wellness">I understand this is a relaxation and mindfulness tool, not a medical device or treatment.</string>
+    <string name="safety_cta">I Understand &amp; Continue</string>
+
+    <string name="sanctuary_greeting">Sanctuary</string>
+    <string name="sanctuary_tagline">Rhythmic light &amp; harmonic sound for still contemplation.</string>
+    <string name="sanctuary_featured_label">EVENING RITUAL</string>
+    <string name="sanctuary_library_title">Curated Journeys</string>
+    <string name="sanctuary_safety_cap">Capped below 15 Hz</string>
+
+    <string name="detail_begin_ritual">Prepare Session</string>
+    <string name="detail_frequency_arc">Frequency Arc</string>
+    <string name="detail_select_duration">Duration</string>
+    <string name="detail_science_heading">Neuroscience Foundation</string>
+    <string name="detail_soundscape_heading">Acoustic Pairing</string>
+    <string name="detail_phases_heading">Session Sequence</string>
+
+    <string name="prep_title">Prepare Your Space</string>
+    <string name="prep_check_headphones">Put on stereo headphones so left and right ears receive the binaural difference tone.</string>
+    <string name="prep_check_room">Dim the room and rest comfortably where you will not be interrupted.</string>
+    <string name="prep_check_distance">Hold the rear flashlight 15–25 cm from closed eyelids. Never look directly into the LED with open eyes.</string>
+    <string name="prep_test_pulse">Preview 3s Gentle Pulse</string>
+    <string name="prep_testing_pulse">Pulsing at 8 Hz…</string>
+    <string name="prep_start_session">Begin Blackout Session</string>
+    <string name="prep_no_flash_notice">No rear flashlight detected on this device. Your session will run with full synchronized binaural and drone audio.</string>
+    <string name="prep_brightness_label">Flashlight Ceiling</string>
+
+    <string name="session_hint_tap">Tap once for controls · Double-tap or Back to end</string>
+    <string name="session_audio_only">Audio-only mode (no flash hardware)</string>
+    <string name="session_paused">Paused</string>
+    <string name="session_countdown_hint">Close your eyes softly</string>
+    <string name="session_end">End</string>
+    <string name="session_pause">Pause</string>
+    <string name="session_resume">Resume</string>
+    <string name="session_complete_title">Gentle Return</string>
+    <string name="session_complete_subtitle">Keep your eyes closed for a few quiet breaths before returning to room light.</string>
+    <string name="session_complete_cta">Return to Sanctuary</string>
+
+    <string name="science_title">The Science</string>
+    <string name="science_subtitle">How rhythmic photic stimulation and binaural acoustics safely guide cortical rhythms.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Audio balance, flashlight comfort, and local session record.</string>
+    <string name="settings_drone_level">Ambient Drone Level</string>
+    <string name="settings_binaural_level">Binaural Beat Level</string>
+    <string name="settings_torch_ceiling">Flashlight Intensity Ceiling</string>
+    <string name="settings_haptics">Gentle Haptic Start &amp; End Cues</string>
+    <string name="settings_review_safety">Review Safety Screening</string>
+</resources>

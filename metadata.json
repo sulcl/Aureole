@@ -1,0 +1,6 @@
+{
+  "name": "Aureole",
+  "description": "Guided neural entrainment meditation using synchronized flashlight rhythms, binaural beats, and warm ambient drones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
